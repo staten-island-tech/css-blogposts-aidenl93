@@ -1,0 +1,61 @@
+html,
+body,
+* {
+  font-size: 10px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-color: #5B7C99;
+    font-family: "Cossette Titre", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  border: 3px solid #E47041;
+  padding: 10px;
+  margin: 30px;
+  background-clip: padding-box;
+  background-color: #E47041;  
+}
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    border: 3px solid #552583;
+    padding: 10px;
+    margin: 50px;
+    background-clip: padding-box;
+    background-color: #FDBA21;  
+}
+img.lebron {
+  border:#E47041 solid 10px;
+  display: block;
+  margin: 0 auto;
+}
+p {
+    font-size: 2rem;
+    text-align: center;
+    margin: 20px;
+    border-color: #000000;
+    color: #fff;
+    border: 3px solid #E47041;
+    padding: 10px;
+    margin: 50px;
+    background-clip: padding-box;
+    background-color:#E47041
+}
+h3{
+    font-size: 2.5rem;
+    text-align: center;
+    border: 3px solid #CF093F;
+    padding: 10px;
+    margin: 50px;
+    background-clip: padding-box;
+    background-color: #F5F4F0;
+    color: #CF093F;  
+}

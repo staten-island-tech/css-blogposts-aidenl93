@@ -15,7 +15,7 @@ body {
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 3rem;  
   text-align: center;
   border: 3px solid #E47041;
   padding: 10px;
@@ -37,7 +37,22 @@ img.lebron {
   display: block;
   margin: 0 auto;
 }
-p {
+p.lebronny {
+    font-size: 2rem;
+    text-align: center;
+    margin: 20px;
+    border-color: #000000;
+    color: #fff;
+    border: 3px solid #552583;
+    padding: 10px;
+    margin: 50px;
+    width: 50%;
+    margin-left:auto;
+    margin-right:auto;
+    background-clip: padding-box;
+    background-color:#E47041
+} 
+p.mikey {
     font-size: 2rem;
     text-align: center;
     margin: 20px;
@@ -46,8 +61,11 @@ p {
     border: 3px solid #E47041;
     padding: 10px;
     margin: 50px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
     background-clip: padding-box;
-    background-color:#E47041
+    background-color:#e44141
 }
 h3{
     font-size: 2.5rem;
@@ -58,4 +76,30 @@ h3{
     background-clip: padding-box;
     background-color: #F5F4F0;
     color: #CF093F;  
+}
+img.mike{
+  border:#CF093F solid 10px;
+  display: block;
+  margin: 0 auto;
+}
+img.stephon{
+  border:#F5F4F0 solid 10px;
+  display: block;
+  margin: 0 auto;
+  width: 300px;
+}
+p.stephonny {
+    font-size: 2rem;
+    text-align: center;
+    margin: 20px;
+    border-color: #000000;
+    color: #000000;
+    border: 3px solid #ffffff;
+    padding: 10px;
+    margin: 50px;
+    width: 50%;
+    margin-left:auto;
+    margin-right:auto;
+    background-clip: padding-box;
+    background-color:#F5F4F0
 }
